@@ -1,0 +1,9 @@
+# Variables de entorno
+.env
+.env.*
+*.env
+
+# Entornos virtuales de Python
+.venv/
+venv/
+env/
