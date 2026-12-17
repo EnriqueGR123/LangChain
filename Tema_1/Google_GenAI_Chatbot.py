@@ -30,7 +30,9 @@ prompt_template = PromptTemplate(
     input_variables=["mensaje", "historial"],
     template="""Eres un asistente útil y amigable. 
 Historial de conversación:
+
 {historial} 
+
 Responde de manera clara y concisa a la siguiente pregunta: {mensaje}""")
 
 cadena = prompt_template | llm
